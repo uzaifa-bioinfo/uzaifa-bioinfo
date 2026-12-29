@@ -1,5 +1,5 @@
 # About Me:
-I am interested in CRISPR-Cas biology, AI-ML in  bioinformatics want to use bioinformatics to understand how proteins behaves. I am at the beginning of this journey and use GitHub to document what I learn.<br><br>Currently learning<br>Pairwise and Multiple sequence allignment tools<br> R, Alphafold and Git<br>Protein structure analysis, validation and interpretation
+I am interested in CRISPR-Cas biology, AI-ML in  bioinformatics and i want to apply bioinformatics skills to understand how proteins behaves. I am at the beginning of this journey and use GitHub to document what I learn.<br><br>Currently learning<br>Pairwise and Multiple sequence allignment tools<br> R, Alphafold and Git<br>Protein structure analysis, validation and interpretation
 
 
 ## 🌐 Socials:
